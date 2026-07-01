@@ -1,0 +1,16 @@
+{
+  "name": "Wells Petroleum & Engineering Limited",
+  "short_name": "Wells",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "302x125",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a"
+}
