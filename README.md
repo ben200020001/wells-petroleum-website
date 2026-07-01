@@ -19,7 +19,7 @@ npm run build
 npm run preview
 ```
 
-## What’s included
+## What's included
 
 - **Layout (Palmer-style):** hero carousel, products grid, info banner, partners section, values + map, footer
 - **Wells content:** vision, mission, values, bulk import, collateral management, BDC/OMC supply
